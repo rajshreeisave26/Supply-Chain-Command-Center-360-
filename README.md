@@ -1,6 +1,3 @@
-# Supply-Chain-Command-Center-360-
-Tableau E-Commerce Logistics &amp; Delivery Performance Analysis. Choose Public.
-
 # 🚚 Supply Chain Command Center 360°
 ### E-Commerce Logistics & Delivery Performance Intelligence
 
